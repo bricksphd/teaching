@@ -7,6 +7,7 @@
 
 ## Grading Policies
 1. All grades are final a week after they are posted or when the final starts, whichever comes sooner.
+2. Many grades are given based on the amount of time you spend out of class on this class. The expected number of hours a student spends out of class per credit hour is given [in the University Catalog](https://catalog.unomaha.edu/aboutuno/registration-to-graduation/course-information).
 
 ## Attendance Policies
 
