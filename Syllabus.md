@@ -4,10 +4,13 @@
 
 1. Please keep this class a welcoming place by never having explicit content.
 1. This class is "bell to bell" cellphone and earbud free unless it is time when you can work on your projects.
+1. You are responsible to check your University-provided email regularly, since this is where I will send communications.
 
 ## Grading Policies
 1. All grades are final a week after they are posted or when the final starts, whichever comes sooner.
-2. Many grades are given based on the amount of time you spend out of class on this class. The expected number of hours a student spends out of class per credit hour is given [in the University Catalog](https://catalog.unomaha.edu/aboutuno/registration-to-graduation/course-information).
+2. I often leave comments when I grade. You are responsible to check these comments.
+3. It is your responsibility to review your grade regularly.
+4. Many grades are given based on the amount of time you spend out of class on this class. The expected number of hours a student spends out of class per credit hour is given [in the University Catalog](https://catalog.unomaha.edu/aboutuno/registration-to-graduation/course-information).
 
 ## Attendance Policies
 
