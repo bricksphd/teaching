@@ -36,6 +36,15 @@
 
 ## AI FAQ
 
+1. How can I prompt AI so that it helps me without violating the academic integrity policy?
+   - Consider explicitly stating what you want from the LLM. For example: `I am a college student in a computer science class. My code has a bug. I want you to help me identify what is wrong without changing my code or giving me the correct code. Instead, explain what is wrong and prompt me on what I can do to fix the problem.` Using this (or any prompt) doesn't guarantee that you won't get code directly from the LLM, but its a start.
+   - If you are using AI inside an IDE (such as VS Code), change the prompt type from `Agent` to `Ask`. This helps the LLM know what kind of help you want.
+   -  Disable inline ghost hints. In VS Code, click on the Copilot/Chat status icon in the bottom right and uncheck inline suggestions (or Next Edit Suggestions, etc.). Another way to disable this is to add the following to a file in the root of your project at `.vscode/settings.json`:
+     `{
+  "github.copilot.enable": {
+    "*": false
+  }
+}`
 1. I had AI contribute significantly to my code (or debugging). Afterword I studied the changes in detail and commented them. Am I still cheating? 
    1. Yes. If you asked another person to contribute to your code significantly and then studied the changes in detail and commented them, it would be cheating.
 1. I had AI contribute significantly to my code (or debugging). Afterword I attributed the work to AI. Am I still cheating?
