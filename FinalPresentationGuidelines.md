@@ -5,13 +5,10 @@
 
 ## Before the Final
 - Collect screencast(s) of you running your project(s)
-  - [OBS](https://obsproject.com/) is recommended
-  - You can also use VuJa in canvas
-- Generate any diagrams to describe your project
+- Generate any diagrams to describe your project (as needed)
 - Combine them into a demo reel between 1:30 and 2 minutes w/o audio
-- Upload to YouTube or Vuja
-- Get a public link to submit
-  - If you use VuJa, you need to make the link pubic in settings
+- Upload to YouTube 
+- Copy the public link and submit via Canvas
 - Practice your presentation
 
 ## During the Final
